@@ -1,0 +1,16 @@
+# per-user configuration written by the setup interview — never ship
+config.md
+
+# runtime data created by the skill
+state/
+backups/
+
+# local design docs and plans — not part of the published skill
+docs/
+
+# python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
