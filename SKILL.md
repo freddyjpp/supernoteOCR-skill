@@ -137,7 +137,7 @@ View each PNG in order. Transcribe the handwriting directly into markdown. Rules
 **Filename matches `YYYYMMDD_HHMMSS.note`** (Supernote default) **and** config:`Daily notes → Enabled` is yes:
 
 - This is a journal entry for that date.
-- Markdown target: config:`Daily notes → Path pattern` inside the notes folder, placeholders resolved from the filename's date.
+- Markdown target: config:`Daily notes → Path pattern` inside config:`Destination → Notes folder`, placeholders resolved from the filename's date.
 - If the target file doesn't exist, create it from config:`Daily notes → Template` (when set). If the template contains placeholder syntax from a templating plugin (e.g. Templater's `<% tp.date.now(...) %>`), fill it in manually with the actual date — never leave placeholder syntax in the file. With no template configured, create the file containing just the entry heading.
 - PDF target (if archive enabled): `<Archive root>/<Daily PDF subpath>/<basename>.pdf`, subpath placeholders resolved from the same date. `<basename>` is the source `.note` filename without extension.
 - Link to embed in the block: `<Link prefix>/<Daily PDF subpath>/<basename>.pdf`.
