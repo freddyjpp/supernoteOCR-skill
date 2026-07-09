@@ -25,7 +25,7 @@ Your AI agent reads the handwriting itself (vision transcription, not classical 
 Clone (or copy) this repository into your agent's skills directory. For Claude Code:
 
 ```bash
-git clone https://github.com/YOURNAME/supernote-sync.git ~/.claude/skills/supernote-sync
+git clone https://github.com/freddyjpp/supernoteOCR-skill.git ~/.claude/skills/supernote-sync
 ```
 
 ## First run
